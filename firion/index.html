@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIRION | Música</title>
+    <style>
+        @font-face {
+            font-family: 'NokiaCellphoneFC';
+            src: url('NokiaKokia.ttf') format('truetype'); /* Reemplaza con la URL real de la fuente */
+        }
+        body {
+            font-family: 'NokiaCellphoneFC', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #ffffff;
+            text-align: center;
+        }
+        .title {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #ffffff;
+            width: 90%;
+            max-width: 400px;
+        }
+        .spotify-embed {
+            width: 90%;
+            max-width: 400px;
+        }
+        .contact {
+            margin-top: 20px;
+        }
+        .contact a {
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">FIRION</div>
+    <div class="spotify-embed">
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/artist/4CIUTI38E5QeoJv9DeiNv9?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+    <footer class="contact">Contacto: <a href="tel:+56951105104">+56951105104</a></footer>
+</body>
+</html>
